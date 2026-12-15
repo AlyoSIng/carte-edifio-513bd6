@@ -1,0 +1,20 @@
+BEGIN:VCARD
+VERSION:3.0
+N:TEISSIER;Sébastien;;;
+FN:Sébastien TEISSIER
+ORG:edifio
+TITLE:Fondateur, maître d'œuvre
+TEL;TYPE=CELL,VOICE:+33683218361
+EMAIL;TYPE=WORK,INTERNET:sebastien@edifio.fr
+EMAIL;TYPE=WORK,INTERNET:contact@edifio.fr
+ADR;TYPE=WORK:;;5 avenue Verlaque;Marseille;;13009;France
+item1.URL:https://edifio.fr
+item1.X-ABLabel:Site edifio
+item2.URL:https://edifio.fr/edifio-suivi
+item2.X-ABLabel:edifio Suivi
+item3.URL:https://edifio.fr/edifio-sourcing
+item3.X-ABLabel:edifio Sourcing
+item4.URL:https://edifio.fr/edifio-act
+item4.X-ABLabel:edifio ACT
+NOTE:Suivi (chantier), Sourcing (appels d'offres), ACT (analyse des offres).
+END:VCARD
